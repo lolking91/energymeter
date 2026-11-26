@@ -30,6 +30,9 @@ shelly:
     - name: upper-unit
       host: ${SHELLY_UPPER_UNIT_HOST}
       type: pro-3em
+    - name: lower-unit
+      host: ${SHELLY_LOWER_UNIT_HOST}
+      type: pro-3em
 
 # Polling schedule
 scheduler:
